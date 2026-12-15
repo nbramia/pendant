@@ -56,7 +56,7 @@ def test_fireworks_backend_parses_json_and_strips_think(monkeypatch):
     assert s.title == "Returning The Library Books"
     assert s.action_items == ["Renew the library books"]
     assert s.category == "personal"
-    assert sent["auth"] == "Bearer k" and sent["model"].endswith("deepseek-v4p1-flash-1017")
+    assert sent["auth"] == "Bearer k" and sent["model"].endswith("deepseek-v4p1-flash-1214")
 
 
 def test_fireworks_failure_falls_back_to_heuristic(monkeypatch):

@@ -127,7 +127,7 @@ Return:
 
 OPENCODE_AUTH = Path.home() / ".local" / "share" / "opencode" / "auth.json"
 FIREWORKS_URL = "https://api.fireworks.ai/inference/v1/chat/completions"
-FIREWORKS_MODEL = "accounts/fireworks/models/deepseek-v4p1-flash-1017"
+FIREWORKS_MODEL = "accounts/fireworks/models/deepseek-v4p1-flash-1214"
 
 
 def fireworks_key() -> str | None:
